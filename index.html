@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght,ROND@6..144,1..1000,0..100&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="board">
+  <section class="left">
+    <svg id="clock" viewBox="-300 -300 600 600" role="img" aria-label="Clock"></svg>
+    <div class="now">
+    <p id="digital"></p>
+    <h1><span id="weekday"></span><span id="date"></span></h1>
+    </div>
+    <div id="weather"></div>
+  </section>
+  <section id="aside" class="panel"></section>
+  <section id="main" class="panel"></section>
+  <div class="side">
+    <section id="due" class="panel"></section>
+    <section id="mail" class="panel"></section>
+  </div>
+  <blockquote id="quote"></blockquote>
+</main>
+<nav id="preview" aria-label="Preview time of day"></nav>
+<script src="sample-data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

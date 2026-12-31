@@ -1,0 +1,851 @@
+{
+ "credit": "Mostly from Wikiquote (en.wikiquote.org), CC BY-SA 4.0",
+ "quotes": [
+  {
+   "text": "Your time is limited, so don’t waste it living someone else’s life.",
+   "who": "Steve Jobs",
+   "company": "Apple",
+   "source": "Stanford commencement address, June 12, 2005"
+  },
+  {
+   "text": "The most important thing is to be able to think what you want, not to say what you want.",
+   "who": "Paul Graham",
+   "company": "Y Combinator",
+   "source": "\"What you can't say\", January 2004"
+  },
+  {
+   "text": "You can get everything in life you want if you will just help enough other people get what they want.",
+   "who": "Zig Ziglar",
+   "company": "Ziglar",
+   "source": "Secrets of Closing the Sale (1984)"
+  },
+  {
+   "text": "If I have a thousand ideas and only one turns out to be good, I am satisfied.",
+   "who": "Alfred Nobel",
+   "company": "Dynamit Nobel",
+   "source": "As quoted in The 12 best Questions To Ask Customers (2001), by Jim Meisenheimer, p. 26."
+  },
+  {
+   "text": "Wherever smart people work, doors are unlocked.",
+   "who": "Steve Wozniak",
+   "company": "Apple",
+   "source": "5th HOPE conference (2004)"
+  },
+  {
+   "text": "If what you’re doing is not seen by some people as science fiction, it’s probably not transformative enough.",
+   "who": "Sergey Brin",
+   "company": "Google",
+   "source": "Mayer, Catherine (August 5, 2013). Meet ‘Schmeat’: Say Hello to the Stem-Cell Hamburger. Time Magazine. Retrieved 2019-08-30."
+  },
+  {
+   "text": "To understand what is coming at you, you need to understand what happened before you.",
+   "who": "Ray Dalio",
+   "company": "Bridgewater",
+   "source": "\"Principles for Dealing with the Changing World Order by Ray Dalio\" (at 7m19s), Principles by Ray Dalio, 2 March 2022."
+  },
+  {
+   "text": "Trust the exponential. Flat looking backwards, vertical looking forwards.",
+   "who": "Sam Altman",
+   "company": "OpenAI",
+   "source": "Conversation on Twitter with Elon Musk (December 3, 2022)"
+  },
+  {
+   "text": "If you don’t have a consensus that it’s nonsense, you don’t have a breakthrough.",
+   "who": "Burt Rutan",
+   "company": "Scaled Composites",
+   "source": "From article: Taylor, Chris (Nov. 29, 2004). The Sky's the Limit. Time, p. 67."
+  },
+  {
+   "text": "I never think about what I want. It’s about what you want to give to other people.",
+   "who": "Oprah Winfrey",
+   "company": "Harpo",
+   "source": "As quoted in The Money Adventure (1998) by Egbert Sukop, p. 128"
+  },
+  {
+   "text": "Do not anticipate trouble, or worry about what may never happen. Keep in the sunlight.",
+   "who": "Benjamin Franklin",
+   "company": "The Library Company",
+   "source": "As quoted in Dictionary of Thoughts (1908) by Tryon Edwards, p. 22"
+  },
+  {
+   "text": "Be careful the environment you choose for it will shape you; be careful the friends you choose for you will become like them.",
+   "who": "W. Clement Stone",
+   "company": "Combined Insurance",
+   "source": "As quoted in How to Be the Employee Your Company Can't Live Without : 18 Ways to Become Indispensable (2006) by Glenn Shepard"
+  },
+  {
+   "text": "We allow no geniuses around our Studio. … It’s kind of fun to do the impossible.",
+   "who": "Walt Disney",
+   "company": "Disney",
+   "source": "As quoted in Animated Architecture (1982) by Derek Walker, p. 10"
+  },
+  {
+   "text": "I was an overnight success all right, but thirty years is a long, long night.",
+   "who": "Ray Kroc",
+   "company": "McDonald’s",
+   "source": "Grinding It Out (1977)"
+  },
+  {
+   "text": "Freedom cannot be bestowed — it must be achieved.",
+   "who": "Elbert Hubbard",
+   "company": "Roycroft",
+   "source": "Elbert Hubbard, in his essay on Booker T. Washington in Little Journeys For 1908, p. 21; Franklin D. Roosevelt later used this line on the occasion of the 74th "
+  },
+  {
+   "text": "When it rains, you put up an umbrella. That is the secret of success in business and management.",
+   "who": "Konosuke Matsushita",
+   "company": "Panasonic",
+   "source": "Kōnosuke Matsushita. Not for Bread Alone: A Business Ethos, a Management Ethic, 1984. p. 111"
+  },
+  {
+   "text": "People rarely succeed unless they have fun in what they are doing.",
+   "who": "Dale Carnegie",
+   "company": "Dale Carnegie Training",
+   "source": "Dale Carnegie, quoted in Permission to Play : Taking Time to Renew Your Smile (2003) by Jill Murphy Long, p. 69"
+  },
+  {
+   "text": "That kind of divine discontent comes from observing customers and noticing that things can always be better.",
+   "who": "Jeff Bezos",
+   "company": "Amazon",
+   "source": "Jeff Bezos explains why Amazon doesn’t really care about its competitors 17 September, 2013."
+  },
+  {
+   "text": "The programmers of tomorrow are the wizards of the future.",
+   "who": "Gabe Newell",
+   "company": "Valve",
+   "source": "{{cite web"
+  },
+  {
+   "text": "The whole fun of living is trying to make something better.",
+   "who": "Charles F. Kettering",
+   "company": "Delco",
+   "source": "As quoted in Dynamic Work Simplification (1971) by W. Clements Zinck, p. 12"
+  },
+  {
+   "text": "I think I have learned that the best way to lift one’s self up is to help someone else.",
+   "who": "Booker T. Washington",
+   "company": "Tuskegee Institute",
+   "source": "The Story of My Life and Work, vol. I (1900), ch. XV: Cuban Education and the Chicago Peace Jubilee Address"
+  },
+  {
+   "text": "Sometimes, a deeper order—a better fit to a purpose—is achieved through simplification rather than further increases in complexity.",
+   "who": "Ray Kurzweil",
+   "company": "Kurzweil Technologies",
+   "source": "The Age of Spiritual Machines: When Computers Exceed Human Intelligence (1999)"
+  },
+  {
+   "text": "Note to self: It’s a good idea to ask, ’What am I not doing?’.",
+   "who": "Ben Horowitz",
+   "company": "Andreessen Horowitz",
+   "source": "The Hard Thing About Hard Things: Building a Business When There Are No Easy Answers (2014)"
+  },
+  {
+   "text": "Live daringly, boldly, fearlessly. Taste the relish to be found in competition — in having to put forth the best within you.",
+   "who": "Henry J. Kaiser",
+   "company": "Kaiser",
+   "source": "\"How to Capture Life's Greatest Values\" in Reader's Digest, Vol. 56 (January 1950), p. 18"
+  },
+  {
+   "text": "How many cares one loses when one decides not to be something, but to be someone.",
+   "who": "Coco Chanel",
+   "company": "Chanel",
+   "source": "As quoted in Contemporary Quotations‎ (1954) by James Beasley Simpson"
+  },
+  {
+   "text": "Outstanding people have one thing in common: an absolute sense of mission.",
+   "who": "Zig Ziglar",
+   "company": "Ziglar",
+   "source": "As quoted in Created for Excellence : 12 keys to Godly Success (1996) by Kevin Baerg, p. 25"
+  },
+  {
+   "text": "Don’t fight forces, use them.",
+   "who": "Buckminster Fuller",
+   "company": "Dymaxion",
+   "source": "In Shelter (May 1932), 2 No. 4, 36, and (Nov 1932) No. 5, 108. Cited in Richard Buckminster Fuller, Joachim Krausse (ed.) and Claude Lichtenstein (ed.), Your Pr"
+  },
+  {
+   "text": "Genius is one percent inspiration, ninety-nine percent perspiration.",
+   "who": "Thomas Edison",
+   "company": "General Electric",
+   "source": "Edison claimed authorship of this statement in a 1927 letter: \"it is quite true I once made the statement that genius is one percent inspiration and 99 percent "
+  },
+  {
+   "text": "You cannot change the world in a day...if you want to change, start from your village.",
+   "who": "Muhammad Yunus",
+   "company": "Grameen Bank",
+   "source": "3 April 2025, in BIMSTEC conference Bangkok"
+  },
+  {
+   "text": "It’s more fun to be a pirate than to join the Navy.",
+   "who": "Steve Jobs",
+   "company": "Apple",
+   "source": "At a retreat in September 1982, as quoted in John Sculley and John A. Byrne, Odyssey: Pepsi to Apple – A Journey of Adventure, Ideas, and the Future (1987), p. "
+  },
+  {
+   "text": "We tell our young managers: ’Don’t be afraid to make a mistake. But make sure you don’t make the same mistake twice’.",
+   "who": "Akio Morita",
+   "company": "Sony",
+   "source": "Akio Morita, cited in: Nick Lyons (1976) The Sony vision. p. 101."
+  },
+  {
+   "text": "Do nothing, say nothing, and be nothing, and you’ll never be criticized.",
+   "who": "Elbert Hubbard",
+   "company": "Roycroft",
+   "source": "\"John North Willys\", in Elbert Hubbard's Selected Writings, Part 2 (1922), p. 335"
+  },
+  {
+   "text": "There’s a rule they don’t teach you at the Harvard Business School. It is, if anything is worth doing, it’s worth doing to excess.",
+   "who": "Edwin H. Land",
+   "company": "Polaroid",
+   "source": "Comment after a 1977 Polaroid shareholder's meeting, as quoted in The Icarus Paradox: How Exceptional Companies Bring About Their Own Downfall; New Lessons in t"
+  },
+  {
+   "text": "The most worth-while thing is to try to put happiness into the lives of others.",
+   "who": "Robert Baden-Powell",
+   "company": "Scouting",
+   "source": "Letter (September 1940)"
+  },
+  {
+   "text": "What other people label or might try to call failure, I have learned is just God’s way of pointing you in a new direction.",
+   "who": "Oprah Winfrey",
+   "company": "Harpo",
+   "source": "Oprah's commencement speech at Howard University (May 12, 2007)"
+  },
+  {
+   "text": "The most important thing for a young man is to establish a credit — a reputation, character.",
+   "who": "John D. Rockefeller",
+   "company": "Standard Oil",
+   "source": "The Men Who Are Making America (1918) by Bertie Charles Forbes"
+  },
+  {
+   "text": "Great achievers are driven, not so much by the pursuit of success, but by the fear of failure.",
+   "who": "Larry Ellison",
+   "company": "Oracle",
+   "source": "Evan Elite : Lesson #4: Break Through That Wall."
+  },
+  {
+   "text": "If things are not failing you are not innovating enough.",
+   "who": "Elon Musk",
+   "company": "SpaceX",
+   "source": "Fast Company, article \"Hondas in Space\" (1 February 2005)"
+  },
+  {
+   "text": "Flaming enthusiasm, backed up by horse sense and persistence, is the quality that most frequently makes for success.",
+   "who": "Dale Carnegie",
+   "company": "Dale Carnegie Training",
+   "source": "As quoted in A Joke, a Quote, & the Word : Feed Your Body, Soul and Spirit (2006) by Ronald P. Keeven, p. 147"
+  },
+  {
+   "text": "There is no power on earth, that can neutralize the influence of a high, pure, simple and useful life.",
+   "who": "Booker T. Washington",
+   "company": "Tuskegee Institute",
+   "source": "\"The Virtue of Simplicity,\" from Character Building: Being Addresses Delivered on Sunday Evenings to the Students of Tuskegee Institute (1902), p. 41"
+  },
+  {
+   "text": "Young people will have the seeds you bury in their minds and when they grow up they will change the world.",
+   "who": "Jack Ma",
+   "company": "Alibaba",
+   "source": "\"5 Life Lessons From Alibaba Founder Jack Ma\", Time (Sept. 23, 2014)"
+  },
+  {
+   "text": "If you desire many things, many things will seem but a few.",
+   "who": "Benjamin Franklin",
+   "company": "The Library Company",
+   "source": "Poor Richard's Almanack (1736), November"
+  },
+  {
+   "text": "When you reach for the stars, you may not get one, but you won’t get a handful of mud either.",
+   "who": "Leo Burnett",
+   "company": "Leo Burnett",
+   "source": "As quoted in Reader's Digest January 1985"
+  },
+  {
+   "text": "Good programmers know what to write. Great ones know what to rewrite (and reuse).",
+   "who": "Eric S. Raymond",
+   "company": "Open Source Initiative",
+   "source": "\"The Mail Must Get Through\""
+  },
+  {
+   "text": "What you get by achieving your goals is not as important as what you become by achieving your goals.",
+   "who": "Zig Ziglar",
+   "company": "Ziglar",
+   "source": "As quoted in Secrets of Superstar Speakers: Wisdom from the Greatest Motivators of Our Time (2000) by Lilly Walters, p. 96"
+  },
+  {
+   "text": "Money is in some respects like fire; it is a very excellent servant but a terrible master.",
+   "who": "P. T. Barnum",
+   "company": "Barnum & Bailey",
+   "source": "Ch. 3: \"Avoid Debt\""
+  },
+  {
+   "text": "Responsibilities gravitate to the person who can shoulder them.",
+   "who": "Elbert Hubbard",
+   "company": "Roycroft",
+   "source": "\"J.B. Runs Things,\" Short Stories and Index: Elbert Hubbard's Selected Writings, Part 14 (1923), p. 278"
+  },
+  {
+   "text": "Thinking is a momentary dismissal of irrelevancies.",
+   "who": "Buckminster Fuller",
+   "company": "Dymaxion",
+   "source": "Utopia or Oblivion: The Prospects of Humanity (1969)"
+  },
+  {
+   "text": "Your most unhappy customers are your greatest source of learning.",
+   "who": "Bill Gates",
+   "company": "Microsoft",
+   "source": "Business @ The Speed of Thought (1999)"
+  },
+  {
+   "text": "I am not ashamed of my past and don’t intend to be ashamed of it.",
+   "who": "Madam C. J. Walker",
+   "company": "Madam C. J. Walker Company",
+   "source": "Walker on the importance of embracing one's journey and using it as a source of empowerment rather than shame."
+  },
+  {
+   "text": "Concentrate all your thoughts upon the work at hand. The sun’s rays do not burn until brought to a focus.",
+   "who": "Alexander Graham Bell",
+   "company": "Bell Telephone",
+   "source": "Bell Telephone Talk (1901)"
+  },
+  {
+   "text": "The greatest success goes to the person who is not afraid to fail in front of even the largest audience.",
+   "who": "David Packard",
+   "company": "Hewlett-Packard",
+   "source": "p. 393"
+  },
+  {
+   "text": "A company will get nowhere if all of the thinking is left to management.",
+   "who": "Akio Morita",
+   "company": "Sony",
+   "source": "Akio Morita, cited in: John Raymond Phillips (1994) The future of labor-management cooperative programs. p. 6."
+  },
+  {
+   "text": "The world cares very little what you or I know, but it does care a great deal about what you or I do.",
+   "who": "Booker T. Washington",
+   "company": "Tuskegee Institute",
+   "source": "Address to the African Methodist Episcopal Zion Church, Boston, Massachusetts (30 July 1903), printed in \"Account of the Boston Riot,\" Boston Globe (31 July 190"
+  },
+  {
+   "text": "Turn your wounds into wisdom.",
+   "who": "Oprah Winfrey",
+   "company": "Harpo",
+   "source": "OWN Network on \"Oprah Winfrey Show\""
+  },
+  {
+   "text": "I believe in being an innovator.",
+   "who": "Walt Disney",
+   "company": "Disney",
+   "source": "As quoted in Cult of the Mouse : Can We Stop Corporate Greed From Killing Innovation in America? (2004) by Henry M. Caroselli, p. 94"
+  },
+  {
+   "text": "In order to be irreplaceable one must always be different.",
+   "who": "Coco Chanel",
+   "company": "Chanel",
+   "source": "As quoted in Coco Chanel : Her Life, Her Secrets (1971) by Marcel Haedrich"
+  },
+  {
+   "text": "The most important persuasion tool you have in your entire arsenal is integrity.",
+   "who": "Zig Ziglar",
+   "company": "Ziglar",
+   "source": "As quoted in Refining Your Style : Learning from Respected Communicators (2004) by Dave Stone, p. 143"
+  },
+  {
+   "text": "Take a chance! All life is a chance. The man who goes farthest is generally the one who is willing to do and dare.",
+   "who": "Dale Carnegie",
+   "company": "Dale Carnegie Training",
+   "source": "from Dale Carnegie’s Scrapbook, ed. Dorothy Carnegie, as cited in Words of Wisdom, William Safire & Leonard Safir, Simon and Schuster (reprint, 1990), p. 87"
+  },
+  {
+   "text": "Bad companies are destroyed by crisis, Good companies survive them, Great companies are improved by them.",
+   "who": "Andrew Grove",
+   "company": "Intel",
+   "source": "Andy Grove, December 1994; cited in: Albert Yu (1998) Creating the digital future. p. 93 : After the Pentium Processor flaw in December 1994"
+  },
+  {
+   "text": "A problem thoroughly understood is always fairly simple. Found your opinions on facts, not prejudices. We know too many things that are not true.",
+   "who": "Charles F. Kettering",
+   "company": "Delco",
+   "source": "As quoted in Dynamic Work Simplification (1971) by W. Clements Zinck, p. 122"
+  },
+  {
+   "text": "Sometimes when you innovate, you make mistakes. It is best to admit them quickly, and get on with improving your other innovations.",
+   "who": "Steve Jobs",
+   "company": "Apple",
+   "source": "Quoted in Steve Jobs, the Journey Is the Reward (1988) by Jeffrey S. Young"
+  },
+  {
+   "text": "One machine can do the work of fifty ordinary men. No machine can do the work of one extraordinary man.",
+   "who": "Elbert Hubbard",
+   "company": "Roycroft",
+   "source": "p. 151"
+  },
+  {
+   "text": "Nothing so conclusively proves a man’s ability to lead others as what he does from day to day to lead himself.",
+   "who": "Thomas J. Watson",
+   "company": "IBM",
+   "source": "Watson (1939) in: American druggist Vol 100. p. 40."
+  },
+  {
+   "text": "Only while sleeping one makes no mistakes. Making mistakes is the privilege of the active—of those who can correct their mistakes and put them right.",
+   "who": "Ingvar Kamprad",
+   "company": "IKEA",
+   "source": "\"The Testament of a Furniture Dealer\" (1976)."
+  },
+  {
+   "text": "Well done is better than well said.",
+   "who": "Benjamin Franklin",
+   "company": "The Library Company",
+   "source": "Poor Richard's Almanack (1737)"
+  },
+  {
+   "text": "Sometimes it’s important to wake up and stop dreaming. When a really great dream shows up, grab it.",
+   "who": "Larry Page",
+   "company": "Google",
+   "source": "Larry Page’s University of Michigan Commencement Address, 2009."
+  },
+  {
+   "text": "The only way to do great work is to love what you do.",
+   "who": "Steve Jobs",
+   "company": "Apple",
+   "source": "Stanford commencement address, June 12, 2005"
+  },
+  {
+   "text": "One thing is certain in business. You and everyone around you will make mistakes.",
+   "who": "Richard Branson",
+   "company": "Virgin",
+   "source": "From Richard Branson's blog ‘Learning from mistakes’ on the Virgin Website"
+  },
+  {
+   "text": "There’s great value in being able to step back and laugh at yourself, at life and at attitudes. Laughter helps you put everything into perspective.",
+   "who": "Jim Henson",
+   "company": "The Jim Henson Company",
+   "source": "Interview with The Boston Globe (1989)"
+  },
+  {
+   "text": "I am convinced all of humanity is born with more gifts than we know. Most are born geniuses and just get de-geniused rapidly.",
+   "who": "Buckminster Fuller",
+   "company": "Dymaxion",
+   "source": "Statement made in 1974, quoted in People magazine. In Thomas T. K. Zung, \"Buckminster Fuller: Anthology for the New Millenium\" (2002), 174."
+  },
+  {
+   "text": "I think the way to \"solve\" the problem of procrastination is to let delight pull you instead of making a to-do list push you.",
+   "who": "Paul Graham",
+   "company": "Y Combinator",
+   "source": "\"Good And Bad Procrastination\", December 2005"
+  },
+  {
+   "text": "Expect the best. Prepare for the worst. Capitalize on what comes.",
+   "who": "Zig Ziglar",
+   "company": "Ziglar",
+   "source": "As quoted in Trigger Events – How To Find Your Next Customer (2007) by Alen Majer, p. 22"
+  },
+  {
+   "text": "There are two ways of exerting one’s strength: one is pushing down, the other is pulling up.",
+   "who": "Booker T. Washington",
+   "company": "Tuskegee Institute",
+   "source": "As quoted in The Great Quotations (1971) edited by George Seldes, p. 366"
+  },
+  {
+   "text": "It had to be that artistically perfect, because it represents yourself when you do a great design.",
+   "who": "Steve Wozniak",
+   "company": "Apple",
+   "source": "Bloomberg interviews in the 2010s"
+  },
+  {
+   "text": "Leave this world a little better than you found it.",
+   "who": "Robert Baden-Powell",
+   "company": "Scouting",
+   "source": "Baden-Powell's Last Message (1941)"
+  },
+  {
+   "text": "Trust your heart, and success will come to you.",
+   "who": "Oprah Winfrey",
+   "company": "Harpo",
+   "source": "OWN Network on \"Oprah Winfrey Show\""
+  },
+  {
+   "text": "All you’ve got to do is own up to your ignorance honestly, and you’ll find people who are eager to fill your head with information.",
+   "who": "Walt Disney",
+   "company": "Disney",
+   "source": "As quoted by Mike Strickland, Director of Photographers at Walt Disney, Co. in Power Marketing for Wedding and Portrait Photographers (2004) by Mitche Graf, p. "
+  },
+  {
+   "text": "So remember this graduates: when people start saying you’re crazy, you just might be on to the most important innovation of your life.",
+   "who": "Larry Ellison",
+   "company": "Oracle",
+   "source": "Ellison's 2016 graduation speech to the University of Southern California, in relation to creating the first relational database"
+  },
+  {
+   "text": "I believe that if you think small, you’ll stay small.",
+   "who": "Ray Kroc",
+   "company": "McDonald’s",
+   "source": "Grinding It Out (1977)"
+  },
+  {
+   "text": "A failure is a man who has blundered, but is not able to cash in the experience.",
+   "who": "Elbert Hubbard",
+   "company": "Roycroft",
+   "source": "The Roycraft Dictionary and Book of Epigrams (1923)"
+  },
+  {
+   "text": "When something is important enough, you do it even if the odds are not in your favor.",
+   "who": "Elon Musk",
+   "company": "SpaceX",
+   "source": "18 March 2012 60 Minutes, season 44, episode 26"
+  },
+  {
+   "text": "It is a kind of law of nature. The goal one aims for can rarely be reached by a direct road.",
+   "who": "Konosuke Matsushita",
+   "company": "Panasonic",
+   "source": "p. 47"
+  },
+  {
+   "text": "You can make more friends in two months by being interested in them, than in two years by making them interested in you.",
+   "who": "Dale Carnegie",
+   "company": "Dale Carnegie Training",
+   "source": "p. 52 (in 1998 edition)"
+  },
+  {
+   "text": "If you absolutely can’t tolerate critics, then don’t do anything new or interesting.",
+   "who": "Jeff Bezos",
+   "company": "Amazon",
+   "source": "What Amazon's Jeff Bezos thinks about Peter Thiel and Hulk Hogan vs. Gawker (BoingBoing) (dubbed \"The Bezos Principle\" by Walt Mossberg) June 2016"
+  },
+  {
+   "text": "If you are nothing but profit-conscious, you cannot see the opportunities ahead.",
+   "who": "Akio Morita",
+   "company": "Sony",
+   "source": "p. 157."
+  },
+  {
+   "text": "If a man is not bound down, he is sure to succeed.",
+   "who": "Alexander Graham Bell",
+   "company": "Bell Telephone",
+   "source": "Bell Telephone Talk (1901)"
+  },
+  {
+   "text": "The power of ideas to transform the world is itself accelerating.",
+   "who": "Ray Kurzweil",
+   "company": "Kurzweil Technologies",
+   "source": "p. 3"
+  },
+  {
+   "text": "Following conventional wisdom and relying on shortcuts can be worse than knowing nothing at all.",
+   "who": "Ben Horowitz",
+   "company": "Andreessen Horowitz",
+   "source": "Forbes: \"5 Obstacles That Inspired Me To Innovate\" (28 June 2018)"
+  },
+  {
+   "text": "Problems are only opportunities in work clothes.",
+   "who": "Henry J. Kaiser",
+   "company": "Kaiser",
+   "source": "Quoted in The Congressional Record, August 24, 1967"
+  },
+  {
+   "text": "The most courageous act is still to think for yourself. Aloud.",
+   "who": "Coco Chanel",
+   "company": "Chanel",
+   "source": "As quoted in Believing in Ourselves (1992) by Armand Eisen, p. 39"
+  },
+  {
+   "text": "Failure has been correctly identified as the line of least persistence.",
+   "who": "Zig Ziglar",
+   "company": "Ziglar",
+   "source": "See You at the Top (2000)"
+  },
+  {
+   "text": "You never change things by fighting the existing reality. To change something, build a new model that makes the existing model obsolete.",
+   "who": "Buckminster Fuller",
+   "company": "Dymaxion",
+   "source": "As quoted in Beyond Civilization: Humanity's Next Great Adventure (1999), by Daniel Quinn, p. 137"
+  },
+  {
+   "text": "If you show people the problems and you show people the solutions they will be moved to act.",
+   "who": "Bill Gates",
+   "company": "Microsoft",
+   "source": "At Live8 (2 July 2005) as reported in BBC News (4 July 2005)"
+  },
+  {
+   "text": "Love your Enemies, for they tell you your Faults.",
+   "who": "Benjamin Franklin",
+   "company": "The Library Company",
+   "source": "Poor Richard's Almanack (1756); this has also been quoted in a paraphrased form used by Bill Clinton in [1998 address to Beijing University, as \"Our critics are"
+  },
+  {
+   "text": "There is no escape — man drags man down, or man lifts man up.",
+   "who": "Booker T. Washington",
+   "company": "Tuskegee Institute",
+   "source": "As quoted in The Great Quotations (1971) edited by George Seldes, p. 366"
+  },
+  {
+   "text": "Making money from business is happiness, but making other people happy is super happiness.",
+   "who": "Muhammad Yunus",
+   "company": "Grameen Bank",
+   "source": "10 April 2025, in Bangladesh Investment Summit-2025 at Hotel Intercontinental"
+  },
+  {
+   "text": "You‘ve got to start with the customer experience and work backwards to the technology.",
+   "who": "Steve Jobs",
+   "company": "Apple",
+   "source": "May 1997, World Wide Developers Conference (online video)52:15/52:22"
+  },
+  {
+   "text": "The best preparation for good work tomorrow is to do good work today.",
+   "who": "Elbert Hubbard",
+   "company": "Roycroft",
+   "source": "p. 242"
+  },
+  {
+   "text": "Surround yourself with people only who are going to take you higher.",
+   "who": "Oprah Winfrey",
+   "company": "Harpo",
+   "source": "OWN Network on \"Oprah Winfrey Show\""
+  },
+  {
+   "text": "Disneyland will never be completed. It will continue to grow as long as there is imagination left in the world.",
+   "who": "Walt Disney",
+   "company": "Disney",
+   "source": "A similar quotes about EPCOT and other similar statements about Disneyland also exist."
+  },
+  {
+   "text": "Abilities wither under criticism, they blossom under encouragement.",
+   "who": "Dale Carnegie",
+   "company": "Dale Carnegie Training",
+   "source": "p. 220 (in 1998 edition)"
+  },
+  {
+   "text": "If you don’t give up, You still have a Chance to Win. Giving up is a Great Failure.",
+   "who": "Jack Ma",
+   "company": "Alibaba",
+   "source": "Jack Ma Quotes That Will Change Your Life Forever"
+  },
+  {
+   "text": "The Wright brothers flew right through the smoke screen of impossibility.",
+   "who": "Charles F. Kettering",
+   "company": "Delco",
+   "source": "As quoted in Professional Amateur: The Biography Of Charles Franklin Kettering, Thomas Alvin Boyd, 1957 p. 88 (Internet Archive)"
+  },
+  {
+   "text": "Friction makes sparks and sparks start creative conflagrations.",
+   "who": "Leo Burnett",
+   "company": "Leo Burnett",
+   "source": "Quote 93"
+  },
+  {
+   "text": "Respect, recognition, and reward flows out of performance.",
+   "who": "N. R. Narayana Murthy",
+   "company": "Infosys",
+   "source": "p. 31"
+  },
+  {
+   "text": "Success occurs when opportunity meets preparation.",
+   "who": "Zig Ziglar",
+   "company": "Ziglar",
+   "source": "See You at the Top (2000)"
+  },
+  {
+   "text": "I believe people work for satisfaction.",
+   "who": "Akio Morita",
+   "company": "Sony",
+   "source": "p. 186."
+  },
+  {
+   "text": "Politeness and civility are the best capital ever invested in business.",
+   "who": "P. T. Barnum",
+   "company": "Barnum & Bailey",
+   "source": "Ch. 17: \"Be polite and kind to your customers\""
+  },
+  {
+   "text": "Few things can help an individual more than to place responsibility on him, and to let him know that you trust him.",
+   "who": "Booker T. Washington",
+   "company": "Tuskegee Institute",
+   "source": "Chapter XI: Making Their Beds Before They Could Lie On Them"
+  },
+  {
+   "text": "The greatest mistake you can make in life is to be continually fearing you will make one.",
+   "who": "Elbert Hubbard",
+   "company": "Roycroft",
+   "source": "The Note Book of Elbert Hubbard (1927)"
+  },
+  {
+   "text": "Realistic thinking accrues only after mistake making, which is the cosmic wisdom’s most cogent way of teaching each of us how to carry on.",
+   "who": "Buckminster Fuller",
+   "company": "Dymaxion",
+   "source": "In Buckminster Fuller and Answar Dil, Humans in Universe (1983), 218."
+  },
+  {
+   "text": "Life is so short. Why waste a single day of it doing something that doesn’t matter, that doesn’t try to do something big?",
+   "who": "Dean Kamen",
+   "company": "DEKA",
+   "source": "Iconoclasts: Isabella Rosselini & Dean Kamen (2006)"
+  },
+  {
+   "text": "Don’t sit down and wait for opportunities to come. Get up and make them.",
+   "who": "Madam C. J. Walker",
+   "company": "Madam C. J. Walker Company",
+   "source": "C.J. Walker's unwavering belief in taking action, seizing opportunities, and creating one's path to success."
+  },
+  {
+   "text": "If we all worked on the assumption that what is accepted as true is really true, there would be little hope of advance.",
+   "who": "Orville Wright",
+   "company": "Wright Company",
+   "source": "Letter to George A. Spratt (7 June 1908); as published in \"Miracle at Kitty Hawk: Unpublished Letters of the Wright Brothers\" by Fred C. Kelly, Part III, The At"
+  },
+  {
+   "text": "A man, as a general rule, owes very little to what he is born with — a man is what he makes of himself.",
+   "who": "Alexander Graham Bell",
+   "company": "Bell Telephone",
+   "source": "Bell Telephone Talk (1901)"
+  },
+  {
+   "text": "Human Felicity is produc’d not so much by great Pieces of good Fortune that seldom happen, as by little Advantages that occur every Day.",
+   "who": "Benjamin Franklin",
+   "company": "The Library Company",
+   "source": "Part III, p. 108"
+  },
+  {
+   "text": "Set out to build a company and make a contribution, not an empire and a fortune.",
+   "who": "David Packard",
+   "company": "Hewlett-Packard",
+   "source": "p. 394"
+  },
+  {
+   "text": "Happiness is not mere pleasure, not the outcome of wealth. It is the result of active work rather than passive enjoyment of pleasure.",
+   "who": "Robert Baden-Powell",
+   "company": "Scouting",
+   "source": "How to be happy though rich or poor (1930)"
+  },
+  {
+   "text": "Nourish what makes you feel confident, connected, contented. Opportunity will rise to meet you.",
+   "who": "Oprah Winfrey",
+   "company": "Harpo",
+   "source": "p. 188"
+  },
+  {
+   "text": "All our dreams can come true — if we have the courage to pursue them.",
+   "who": "Walt Disney",
+   "company": "Disney",
+   "source": "Ch. 3 : Imagination Unlimited, p. 63; Unsourced variant: All your dreams can come true if you have the courage to pursue them."
+  },
+  {
+   "text": "My birthday wish for Wikipedia is: Let’s go forward and see what we can do next.",
+   "who": "Jimmy Wales",
+   "company": "Wikipedia",
+   "source": "Remarks on Wikipedia's 25th Anniversary (15 January 2026)"
+  },
+  {
+   "text": "Don’t spend time beating on a wall, hoping to transform it into a door.",
+   "who": "Coco Chanel",
+   "company": "Chanel",
+   "source": "As quoted in You've Got Style : Your Personal Guide for Relating to Others‎ (2000) by Robert Rohm , p. 29"
+  },
+  {
+   "text": "I had all the disadvantages necessary for success.",
+   "who": "Larry Ellison",
+   "company": "Oracle",
+   "source": "2018 interview with Fox Business"
+  },
+  {
+   "text": "Possibly, the most common error of a smart engineer is to optimize something that should not exist.",
+   "who": "Elon Musk",
+   "company": "SpaceX",
+   "source": "Said while giving tour of Starbase to Tim Dodd (July 30, 2021), https://www.youtube.com/watch?v=t705r8ICkRw"
+  },
+  {
+   "text": "Desire is the ingredient that changes the hot water of mediocrity to the steam of outstanding success.",
+   "who": "Zig Ziglar",
+   "company": "Ziglar",
+   "source": "See You at the Top (2000)"
+  },
+  {
+   "text": "Remember, today is the tomorrow you worried about yesterday.",
+   "who": "Dale Carnegie",
+   "company": "Dale Carnegie Training",
+   "source": "p. 237. Part 8 : How I Conquered Worry,"
+  },
+  {
+   "text": "I never did a day’s work in my life, it was all fun.",
+   "who": "Thomas Edison",
+   "company": "General Electric",
+   "source": "As quoted in Edison & Ford Quote Book (2003) edited by Edison & Ford Winter Estates"
+  },
+  {
+   "text": "Your career is your business, and you are its CEO.",
+   "who": "Andrew Grove",
+   "company": "Intel",
+   "source": "Andrew Grove (1999) cited in: George M. Dupuy, ‎David H. Dupuy (2004) Career preparation: a transition guide for students. p. 4"
+  },
+  {
+   "text": "In his own way each man must struggle, lest the moral law become a far-off abstraction utterly separated from his active life.",
+   "who": "Jane Addams",
+   "company": "Hull House",
+   "source": "As quoted in The MacMillan Dictionary of Quotations (1989) by John Daintith, Hazel Egerton, Rosalind Ferguson, Anne Stibbs and Edmund Wright, p. 374."
+  },
+  {
+   "text": "Just do something that lights you up, and lights up your customers, and lights up the world and scale to that.",
+   "who": "Tim O'Reilly",
+   "company": "O’Reilly Media",
+   "source": "Interview in New York by Publishing Point group (29 September 2010)"
+  },
+  {
+   "text": "We used to dream about this stuff. Now we get to build it. It’s pretty great.",
+   "who": "Steve Jobs",
+   "company": "Apple",
+   "source": "Keynote address at the Apple Worldwide Developers Conference (June 2004)"
+  },
+  {
+   "text": "The way to learn to earn a living is to go at it and earn a living.",
+   "who": "Elbert Hubbard",
+   "company": "Roycroft",
+   "source": "The Note Book of Elbert Hubbard (1927)"
+  },
+  {
+   "text": "Most things still remain to be done!",
+   "who": "Ingvar Kamprad",
+   "company": "IKEA",
+   "source": "Quoted by Martin Enthed in \"\", June 24, 2014."
+  },
+  {
+   "text": "I think things that work well start to look good as well.",
+   "who": "James Dyson",
+   "company": "Dyson",
+   "source": "Interview about his career on the BBC's Desert Island Discs (source) (25 Jun 1999)"
+  },
+  {
+   "text": "Nothing ever comes to me, that is worth having, except as the result of hard work.",
+   "who": "Booker T. Washington",
+   "company": "Tuskegee Institute",
+   "source": "Chapter XII: Raising Money"
+  },
+  {
+   "text": "Have a healthy disregard for the impossible.",
+   "who": "Larry Page",
+   "company": "Google",
+   "source": "Larry Page's Google Zeitgeist 2012 talk"
+  },
+  {
+   "text": "You can be totally rational with a machine. But if you work with people, sometimes logic often has to take a backseat to understanding.",
+   "who": "Akio Morita",
+   "company": "Sony",
+   "source": "p. 202."
+  },
+  {
+   "text": "There is no joy equal to that of being able to work for all humanity and doing what you’re doing well.",
+   "who": "Buckminster Fuller",
+   "company": "Dymaxion",
+   "source": "Critical Path (1981)"
+  },
+  {
+   "text": "Success is a lousy teacher. It seduces smart people into thinking they can’t lose.",
+   "who": "Bill Gates",
+   "company": "Microsoft",
+   "source": "The Road Ahead (1995)"
+  },
+  {
+   "text": "Elegance is not about being noticed, but about being remembered.",
+   "who": "Giorgio Armani",
+   "company": "Armani",
+   "source": "As quoted in La Repubblica (4 September 2025)"
+  }
+ ]
+}
